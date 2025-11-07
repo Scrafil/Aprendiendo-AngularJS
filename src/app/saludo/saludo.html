@@ -1,0 +1,7 @@
+<section class="saludo">
+  <div class="saludo-container">
+    <h2>Saludo</h2>
+    <input [(ngModel)]="nombre" placeholder="Escribe tu nombre" />
+    <p>Hola <strong>{{ nombre ? (nombre | capitalizar) : 'invitado' }}</strong></p>
+  </div>
+</section>
